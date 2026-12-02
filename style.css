@@ -152,10 +152,6 @@
   .about p { font-size: 14px; line-height: 1.7; }
   .about p + p { margin-top: 8px; }
   .about del { color: var(--muted); text-decoration-thickness: 4px; }
-  .about code {
-    padding: 1px 6px; border-radius: 6px; background: var(--track);
-    font: inherit; font-weight: 700; white-space: nowrap;
-  }
   .about a { color: inherit; font-weight: 700; }
   .about form { margin-top: 18px; text-align: right; }
   .about form button {
